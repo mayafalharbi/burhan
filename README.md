@@ -9,7 +9,7 @@ Sign in with any of the demo accounts (any password works). Each role sees its o
 > This is the Capstone I interface prototype. Readings and experiment results are sample data. The full bridge is built and measured in Capstone II.
 
 ## Team
-Dana Abdulrazak · Maya Alharbi · Haia Bahaaldeen · Linah Sarhan
+Maya Alharbi · Dana Abdulrazak · Haia Bahaaldeen · Linah Sarhan
 
 Supervised by Dr. Anas Al Tirawi
 Department of Cybersecurity, Dar Al-Hekma University
